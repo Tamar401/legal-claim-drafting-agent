@@ -1,0 +1,447 @@
+/* Import professional font */
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700&display=swap');
+
+/* Global RTL and Hebrew support */
+* {
+    font-family: 'Heebo', 'Segoe UI', 'Arial', sans-serif;
+}
+
+/* Hide Streamlit branding */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+/* Hide default sidebar */
+section[data-testid="stSidebar"] {
+    display: none;
+}
+
+/* Main background - clean white */
+.stApp {
+    background: #ffffff;
+}
+
+/* Main container */
+.main .block-container {
+    direction: rtl;
+    padding: 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Top header bar - minimal and clean */
+.top-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem 2rem 1rem 2rem;
+    background: #ffffff;
+    border-bottom: 2px solid #FF6600;
+    margin: 0;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.logo-icon {
+    font-size: 2.5rem;
+}
+
+.logo-text {
+    text-align: center;
+    direction: rtl;
+}
+
+.logo-title {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.logo-subtitle {
+    font-size: 0.9rem;
+    color: #888;
+    margin: 0.3rem 0 0 0;
+    font-weight: 400;
+}
+
+/* Chat container - minimal styling */
+.chat-container {
+    padding: 2rem;
+}
+
+/* RTL for chat messages */
+[data-testid="stChatMessageContent"] {
+    direction: rtl;
+    text-align: right;
+}
+
+[data-testid="stChatMessageContent"] p {
+    text-align: right !important;
+    direction: rtl !important;
+    margin: 0 !important;
+}
+
+/* Chat messages - clean and minimal */
+[data-testid="stChatMessage"] {
+    direction: rtl;
+    background-color: transparent;
+    padding: 0;
+    margin: 1rem 2rem;
+    border: none;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+/* Assistant message - minimal with subtle left border */
+[data-testid="stChatMessage"]:not([data-testid*="user"]) {
+    flex-direction: row-reverse !important;
+}
+
+[data-testid="stChatMessage"]:not([data-testid*="user"]) > div:first-child {
+    order: 2;
+    background: #FF6600 !important;
+    border-radius: 50% !important;
+    width: 45px !important;
+    height: 45px !important;
+    min-width: 45px !important;
+    min-height: 45px !important;
+    max-width: 45px !important;
+    max-height: 45px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+    overflow: hidden !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+[data-testid="stChatMessage"]:not([data-testid*="user"]) > div:first-child img,
+[data-testid="stChatMessage"]:not([data-testid*="user"]) > div:first-child svg,
+[data-testid="stChatMessage"]:not([data-testid*="user"]) > div:first-child span {
+    color: white !important;
+    fill: white !important;
+}
+
+[data-testid="stChatMessage"]:not([data-testid*="user"]) > div:last-child {
+    order: 1;
+    background-color: #fafafa !important;
+    border: none !important;
+    border-right: 3px solid #FF6600 !important;
+    padding: 1.5rem !important;
+    padding-right: 1.5rem !important;
+    color: #1a1a1a;
+    font-size: 1rem;
+    line-height: 1.7;
+    flex: 1;
+    border-radius: 8px;
+    text-align: right !important;
+    direction: rtl !important;
+}
+
+[data-testid="stChatMessage"]:not([data-testid*="user"]) > div:last-child * {
+    text-align: right !important;
+    direction: rtl !important;
+}
+
+/* User message - clean orange background */
+[data-testid="stChatMessage"][data-testid*="user"] {
+    border: none;
+    flex-direction: row-reverse !important;
+}
+
+[data-testid="stChatMessage"][data-testid*="user"] > div:first-child {
+    order: 2;
+    background: #ffffff !important;
+    border-radius: 50% !important;
+    width: 45px !important;
+    height: 45px !important;
+    min-width: 45px !important;
+    min-height: 45px !important;
+    max-width: 45px !important;
+    max-height: 45px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+    overflow: hidden !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+[data-testid="stChatMessage"][data-testid*="user"] > div:first-child img,
+[data-testid="stChatMessage"][data-testid*="user"] > div:first-child svg,
+[data-testid="stChatMessage"][data-testid*="user"] > div:first-child span {
+    color: #FF6600 !important;
+    fill: #FF6600 !important;
+}
+
+[data-testid="stChatMessage"][data-testid*="user"] > div:last-child {
+    order: 1;
+    background: #FF6600 !important;
+    color: white;
+    border: none !important;
+    padding: 1.5rem !important;
+    padding-right: 1.5rem !important;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.7;
+    flex: 1;
+    border-radius: 8px;
+    text-align: right !important;
+    direction: rtl !important;
+}
+
+[data-testid="stChatMessage"][data-testid*="user"] > div:last-child * {
+    text-align: right !important;
+    direction: rtl !important;
+}
+
+/* Input box - minimal with focus effect */
+[data-testid="stChatInput"] {
+    direction: rtl;
+    background: #ffffff;
+    padding: 0 2rem 2rem 2rem;
+}
+
+[data-testid="stChatInput"] textarea {
+    direction: rtl;
+    text-align: right;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    padding: 1rem;
+    transition: all 0.2s ease;
+    background: #fafafa;
+}
+
+[data-testid="stChatInput"] textarea:focus {
+    border: none;
+    box-shadow: none;
+    outline: none;
+    background: #f5f5f5;
+}
+
+/* New case button - clean and minimal */
+.stButton button {
+    background: #FF6600;
+    color: white;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 6px;
+    padding: 0.6rem 1.2rem;
+    transition: all 0.2s ease;
+    box-shadow: none;
+}
+
+.stButton button:hover {
+    background: #ff7a1a;
+    box-shadow: 0 2px 8px rgba(255, 102, 0, 0.2);
+}
+
+/* Success message - minimal */
+.stSuccess {
+    direction: rtl;
+    text-align: right;
+    background-color: #f0f9ff;
+    border-right: 3px solid #FF6600;
+    border-radius: 6px;
+    padding: 1rem 2rem;
+    margin: 2rem;
+    color: #1a1a1a;
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+}
+
+/* Expander - clean */
+[data-testid="stExpander"] {
+    direction: rtl;
+    background-color: #fafafa;
+    border-radius: 6px;
+    border: none;
+    margin: 1rem 2rem;
+}
+
+[data-testid="stExpander"] summary {
+    direction: rtl;
+    text-align: right;
+    font-weight: 600;
+    color: #FF6600;
+    font-size: 1rem;
+    padding: 1rem;
+}
+
+[data-testid="stExpander"] [data-testid="stExpanderDetails"] {
+    padding: 0 1rem 1rem 1rem;
+}
+
+/* Download button - minimal black */
+.stDownloadButton {
+    padding: 0 2rem 2rem 2rem;
+}
+
+.stDownloadButton button {
+    background: #1a1a1a;
+    color: white;
+    font-weight: 500;
+    border-radius: 6px;
+    padding: 0.6rem 1.5rem;
+    border: none;
+    transition: all 0.2s ease;
+    font-size: 0.95rem;
+}
+
+.stDownloadButton button:hover {
+    background: #333333;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Error message - minimal */
+.stError {
+    direction: rtl;
+    text-align: right;
+    border-radius: 6px;
+    background-color: #fff5f5;
+    border-right: 3px solid #ff0000;
+    margin: 2rem;
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+}
+
+/* Draft preview - clean white card */
+.draft-preview {
+    direction: rtl;
+    text-align: right;
+    background-color: #ffffff;
+    padding: 2rem;
+    line-height: 1.8;
+    color: #1a1a1a;
+}
+
+/* Spinner */
+[data-testid="stSpinner"] > div {
+    border-top-color: #FF6600 !important;
+}
+
+/* Typing indicator - 3 dots animation */
+[data-testid="stSpinner"] {
+    direction: rtl !important;
+    text-align: right !important;
+    padding: 0.5rem 2rem !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: center !important;
+}
+
+[data-testid="stSpinner"]::before {
+    content: "...הסוכן מעבד את המידע" !important;
+    direction: rtl !important;
+    text-align: right !important;
+    color: #888 !important;
+    font-size: 0.9rem !important;
+    display: none !important;
+}
+
+/* Custom typing dots */
+@keyframes typingDots {
+    0%, 20% { opacity: 0.3; }
+    50% { opacity: 1; }
+    100% { opacity: 0.3; }
+}
+
+.typing-indicator {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    direction: rtl;
+}
+
+.typing-dots {
+    display: flex;
+    gap: 0.3rem;
+    align-items: center;
+}
+
+.typing-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #FF6600;
+    animation: typingDots 1.4s infinite;
+}
+
+.typing-dot:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.typing-dot:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.typing-avatar {
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+    min-height: 35px;
+    border-radius: 50%;
+    background: #FF6600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+/* Scrollbar - minimal */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #e0e0e0;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #FF6600;
+}
+
+/* Remove extra padding */
+.main .block-container {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+/* Remove top spacing from main */
+.main {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+/* Remove app padding */
+.stApp {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+/* Ensure header is at very top */
+.top-header {
+    margin-top: 0 !important;
+}
