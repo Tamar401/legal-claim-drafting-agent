@@ -1,5 +1,7 @@
 # Legal Claim Drafting Agent
 
+![Chat screen of the claim drafting agent](screenshot.png)
+
 A Hebrew chat agent that interviews the user and drafts a statement of claim for an Israeli small claims court, then exports it as a PDF.
 
 The goal is reliability: a legal document must not contain invented facts. The conversation is therefore controlled by a deterministic LangGraph state machine, and the LLM is used only for focused tasks such as extracting details and drafting the facts section.
